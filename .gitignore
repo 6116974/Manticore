@@ -1,0 +1,9 @@
+.env
+.env.local
+/vendor/
+/node_modules/
+/logs/
+/database/
+.DS_Store
+*.log
+/assets/icons/uploads/
